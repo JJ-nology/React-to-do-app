@@ -8,8 +8,10 @@ const AddItem = ({ itemList, setItemList }) => {
   };
   return (
     <form onSubmit={handleSubmit}>
-      <input type="text" />
-      <button type="submit">+</button>
+      <input type="text" id="addItem" size={40} required autoFocus />
+      <button type="submit" id="plusButton">
+        +
+      </button>
     </form>
   );
 };

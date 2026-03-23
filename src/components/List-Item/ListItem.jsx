@@ -7,13 +7,14 @@ const ListItem = ({ item, handleDelete }) => {
         type="checkbox"
         id={item.id}
         name={item.id}
-        className="list-item"
+        className="listItem"
+        width={10}
       />
       <label htmlFor={item.id} className="strikethrough">
         {item.text}
       </label>
 
-      <button value={item.id} onClick={handleDelete}>
+      <button value={item.id} onClick={handleDelete} className="itemButton">
         -
       </button>
     </div>

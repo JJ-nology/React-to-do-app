@@ -1,3 +1,22 @@
 input[type="checkbox"]:checked + label.strikethrough {
   text-decoration: line-through;
 }
+input {
+  width: 30vw;
+}
+div {
+  padding: 10px;
+}
+button {
+  background-color: #4e8d9c;
+  border-radius: 8px;
+  margin: 2px;
+  margin-right: 10px;
+}
+.listItem {
+  margin-right: -20px;
+}
+.itemButton {
+  margin-right: 60px;
+  float: right;
+}

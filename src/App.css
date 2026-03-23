@@ -1,12 +1,20 @@
 .app {
-  color: yellow;
-  background-color: blueviolet;
-  display: flexbox;
+  color: #edf7bd;
+  width: 100vw;
 }
-
-/* @media screen and (max-width: 450px) {
+h1 {
+  font-size: 3rem;
+  padding-left: 30px;
+}
+button {
+}
+#resetButton {
+  float: right;
+  margin-top: -20px;
+}
+@media screen and (max-width: 450px) {
   .app {
     max-width: 1200px;
     margin: 0 auto;
   }
-} */
+}

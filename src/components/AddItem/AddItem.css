@@ -1,0 +1,12 @@
+input {
+  border-radius: 5px;
+}
+#addItem {
+  height: 25px;
+  width: 55vw;
+  margin-left: 50px;
+}
+#plusButton {
+  margin-top: 5px;
+  margin-left: 10px;
+}

@@ -1,0 +1,12 @@
+.app {
+  color: yellow;
+  background-color: blueviolet;
+  display: flexbox;
+}
+
+/* @media screen and (max-width: 450px) {
+  .app {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+} */

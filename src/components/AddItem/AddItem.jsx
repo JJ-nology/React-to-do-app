@@ -1,11 +1,11 @@
 import "./AddItem.css";
 
-const AddItem = (props) => {
+const AddItem = ({ handleAddItem }) => {
   return (
-    <>
-      <input type="text"></input>
-      <button onClick={props.function}>+</button>
-    </>
+    <form>
+      <input type="text">get milk</input>
+      <button onClick={handleAddItem}>+</button>
+    </form>
   );
 };
 export default AddItem;

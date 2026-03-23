@@ -1,12 +1,25 @@
-const ListItem = (props) => {
+import "./ListItem.css";
+
+const ListItem = ({ item, handleDelete, index }) => {
+  const handleChecked = (e) => {
+    console.log(e);
+  };
   return (
-    <>
-      <input type="checkbox" id={props.id} className="list-item">
-        {props.text}
-      </input>
-      <label for={props.id}>{props.text} </label>
-      <button onClick={props.function}></button>
-    </>
+    <div key={item.id}>
+      <input
+        type="checkbox"
+        id={item.id}
+        name={item.id}
+        className="list-item"
+      />
+      <label htmlFor={item.id} className="strikethrough">
+        {item.text}
+      </label>
+
+      <button value={index} onClick={handleDelete}>
+        -
+      </button>
+    </div>
   );
 };
 export default ListItem;

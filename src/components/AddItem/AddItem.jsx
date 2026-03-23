@@ -1,10 +1,15 @@
 import "./AddItem.css";
 
-const AddItem = ({ handleAddItem }) => {
+const AddItem = ({ itemList, setItemList }) => {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const newItem = e.target[0].value;
+    setItemList = [...itemList, newItem];
+  };
   return (
-    <form>
-      <input type="text">get milk</input>
-      <button onClick={handleAddItem}>+</button>
+    <form onSubmit={handleSubmit}>
+      <input type="text" />
+      <button type="submit">+</button>
     </form>
   );
 };

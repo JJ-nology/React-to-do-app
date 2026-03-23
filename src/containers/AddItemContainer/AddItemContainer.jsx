@@ -2,15 +2,11 @@ import AddItem from "../../components/AddItem/AddItem";
 
 import "./AddItemContainer.css";
 
-const AddItemContainer = (props) => {
-  const handleAddItem = (event) => {
-    event.preventDefault();
-    const item = event.target[0].value;
-    props.setState = [...props.state, item];
-  };
+const AddItemContainer = ({ itemList, setItemList }) => {
   return (
     <>
-      <AddItem function={handleAddItem} />
+      <AddItem itemList={itemList} setItemList={setItemList} />
     </>
   );
 };
+export default AddItemContainer;

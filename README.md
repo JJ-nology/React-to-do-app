@@ -1,3 +1,9 @@
+<h1>Simple To Do List App using React</h1>
+
+<p>A simple application to keep track of any to do items.</p>
+<p>Just type your item and click on the '+' button to add it to the list.</p>
+<p>Click on the checkbox to strke through completed tasks and use the '-' button to delete a task.</p>
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

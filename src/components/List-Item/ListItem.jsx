@@ -1,9 +1,6 @@
 import "./ListItem.css";
 
-const ListItem = ({ item, handleDelete, index }) => {
-  const handleChecked = (e) => {
-    console.log(e);
-  };
+const ListItem = ({ item, handleDelete }) => {
   return (
     <div key={item.id}>
       <input
@@ -16,7 +13,7 @@ const ListItem = ({ item, handleDelete, index }) => {
         {item.text}
       </label>
 
-      <button value={index} onClick={handleDelete}>
+      <button value={item.id} onClick={handleDelete}>
         -
       </button>
     </div>

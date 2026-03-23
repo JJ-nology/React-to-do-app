@@ -6,12 +6,9 @@ const ToDoListContainer = ({ itemList, setItemList }) => {
 
   const handleDelete = (e) => {
     const itemToDelete = e.target.value;
-    // console.log("this is the list", itemList);
-    const newList = itemList.filter((item, index) => {
-      //  console.log(item.id, itemToDelete);
-      return index !== itemToDelete;
+    const newList = itemList.filter((item) => {
+      return item.id !== itemToDelete;
     });
-    console.log("filtered list:", newList);
     setItemList([...newList]);
   };
   return (
@@ -22,7 +19,6 @@ const ToDoListContainer = ({ itemList, setItemList }) => {
             <ListItem item={item} handleDelete={handleDelete} index={index} />
           );
         })}
-      <h2>yes this works</h2>
     </>
   );
 };

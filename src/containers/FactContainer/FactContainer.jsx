@@ -12,10 +12,6 @@ const FactContainer = () => {
       setFact(fact.text);
     });
 
-  return (
-    <>
-      <Fact text={fact} />
-    </>
-  );
+  return <Fact text={fact} />;
 };
 export default FactContainer;

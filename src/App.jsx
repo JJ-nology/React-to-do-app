@@ -3,6 +3,7 @@ import "./App.css";
 
 import AddItemContainer from "./containers/AddItemContainer/AddItemContainer";
 import ToDoListContainer from "./containers/ToDoListContainer/ToDoListContainer";
+import FactContainer from "./containers/FactContainer/FactContainer";
 
 const App = () => {
   const [itemList, setItemList] = useState([]);
@@ -13,6 +14,7 @@ const App = () => {
     <>
       <section className="app">
         <div>
+          <FactContainer />
           <h1>
             My {itemList.length} To {itemList.length == "1" ? "Do" : "Do's"}
           </h1>
